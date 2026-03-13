@@ -1,6 +1,6 @@
 # app.py
 import streamlit as st
-from tabs import utm_bitly, bitly_stats
+from tabs import utm_bitly, bitly_stats, pricing
 
 st.set_page_config(
     page_title="Multi-Tool App",
@@ -23,6 +23,10 @@ PAGES = {
     "Bitly Stats": {
         "icon": "📊",
         "render": bitly_stats.render,
+    },
+    "Pricing": {
+        "icon": "💰",
+        "render": pricing.render,
     },
 }
 
